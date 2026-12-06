@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-06",
+    "subject": "Include Google Search Console verification file in Quarto output",
+    "sha": "af35635a24d3ca73b142f139d70f6ff3fe03416f",
+    "short_sha": "af35635",
+    "url": "https://github.com/richard-costa/richard-costa.github.io/commit/af35635a24d3ca73b142f139d70f6ff3fe03416f"
+  },
+  {
+    "date": "2026-12-06",
     "subject": "google ownership verification",
     "sha": "98ee1617480a480b8274400ea91a30e339ca6646",
     "short_sha": "98ee161",
@@ -75,12 +82,5 @@
     "sha": "37882933247efe697230efcc775fe33f0d61ebdf",
     "short_sha": "3788293",
     "url": "https://github.com/richard-costa/richard-costa.github.io/commit/37882933247efe697230efcc775fe33f0d61ebdf"
-  },
-  {
-    "date": "2026-10-12",
-    "subject": "Let homepage sections follow index.qmd source order",
-    "sha": "00ac696590126847626d71423268f339d531bd24",
-    "short_sha": "00ac696",
-    "url": "https://github.com/richard-costa/richard-costa.github.io/commit/00ac696590126847626d71423268f339d531bd24"
   }
 ]
