@@ -11,6 +11,7 @@ project:
     - data/equations.json
     - data/home-media.json
     - assets/home-media/**
+    - google049b26ac0bdc9be4.html
 
 website:
   title: "Richard Costa"
