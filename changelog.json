@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-06",
+    "subject": "google ownership verification",
+    "sha": "98ee1617480a480b8274400ea91a30e339ca6646",
+    "short_sha": "98ee161",
+    "url": "https://github.com/richard-costa/richard-costa.github.io/commit/98ee1617480a480b8274400ea91a30e339ca6646"
+  },
+  {
+    "date": "2026-11-27",
+    "subject": "ci: validate Quarto rendering on main pushes (#3)",
+    "sha": "9aeb39c67e7a2795d0378e688e1d66b25caf4512",
+    "short_sha": "9aeb39c",
+    "url": "https://github.com/richard-costa/richard-costa.github.io/commit/9aeb39c67e7a2795d0378e688e1d66b25caf4512"
+  },
+  {
+    "date": "2026-11-26",
+    "subject": "Remove empty site sections and dead references",
+    "sha": "73c7035889845bca4efa15930a7d67176ec39262",
+    "short_sha": "73c7035",
+    "url": "https://github.com/richard-costa/richard-costa.github.io/commit/73c7035889845bca4efa15930a7d67176ec39262"
+  },
+  {
     "date": "2026-11-15",
     "subject": "Remove RAG project from now page",
     "sha": "4e0316245c00617fd38cb726ed5985dbd8a91d01",
@@ -61,26 +82,5 @@
     "sha": "00ac696590126847626d71423268f339d531bd24",
     "short_sha": "00ac696",
     "url": "https://github.com/richard-costa/richard-costa.github.io/commit/00ac696590126847626d71423268f339d531bd24"
-  },
-  {
-    "date": "2026-10-12",
-    "subject": "Adjust spacing for wallpaper note below rotation",
-    "sha": "ebcb421113ab0dd7e178b979ddb4b833577b6ea0",
-    "short_sha": "ebcb421",
-    "url": "https://github.com/richard-costa/richard-costa.github.io/commit/ebcb421113ab0dd7e178b979ddb4b833577b6ea0"
-  },
-  {
-    "date": "2026-10-12",
-    "subject": "Align homepage source order and put wallpaper note below rotation",
-    "sha": "4b0b427c3fdb3329196101ec21c06fe2482c0360",
-    "short_sha": "4b0b427",
-    "url": "https://github.com/richard-costa/richard-costa.github.io/commit/4b0b427c3fdb3329196101ec21c06fe2482c0360"
-  },
-  {
-    "date": "2026-10-12",
-    "subject": "small tweak",
-    "sha": "a36e2b3024581cba02309a87ed95e660ab3b48ae",
-    "short_sha": "a36e2b3",
-    "url": "https://github.com/richard-costa/richard-costa.github.io/commit/a36e2b3024581cba02309a87ed95e660ab3b48ae"
   }
 ]

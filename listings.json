@@ -1,6 +1,6 @@
 [
   {
-    "listing": "/index.html",
+    "listing": "/writing.html",
     "items": [
       "/notes/logic/introduction.html",
       "/notes/quantum-mechanics/dirac-riesz.html",
@@ -12,17 +12,13 @@
     ]
   },
   {
-    "listing": "/essays/index.html",
-    "items": []
-  },
-  {
     "listing": "/posts/index.html",
     "items": [
       "/posts/20260520-elephant.html"
     ]
   },
   {
-    "listing": "/writing.html",
+    "listing": "/index.html",
     "items": [
       "/notes/logic/introduction.html",
       "/notes/quantum-mechanics/dirac-riesz.html",
