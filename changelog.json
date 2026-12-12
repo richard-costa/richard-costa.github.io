@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-12-12",
+    "subject": "Simplify site README and document local preview and build commands",
+    "sha": "7fb37c1b6a481585e25d403655897b9c04e55b93",
+    "short_sha": "7fb37c1",
+    "url": "https://github.com/richard-costa/richard-costa.github.io/commit/7fb37c1b6a481585e25d403655897b9c04e55b93"
+  },
+  {
+    "date": "2026-12-12",
+    "subject": "update readme",
+    "sha": "8a7a666d2f8f29cb644d3aeecac0ed49d552eec1",
+    "short_sha": "8a7a666",
+    "url": "https://github.com/richard-costa/richard-costa.github.io/commit/8a7a666d2f8f29cb644d3aeecac0ed49d552eec1"
+  },
+  {
+    "date": "2026-12-12",
     "subject": "Balance wallpaper layout and standardize typography",
     "sha": "25248e42263e2c6761871492e5d2afa65d4f6362",
     "short_sha": "25248e4",
@@ -68,19 +82,5 @@
     "sha": "c4df549a9726ce7086069c1d927e848766938386",
     "short_sha": "c4df549",
     "url": "https://github.com/richard-costa/richard-costa.github.io/commit/c4df549a9726ce7086069c1d927e848766938386"
-  },
-  {
-    "date": "2026-10-17",
-    "subject": "update wallpapers and fix arch setup repo path",
-    "sha": "6f580262b103b1c91896a8fdc52a5355e0eac6de",
-    "short_sha": "6f58026",
-    "url": "https://github.com/richard-costa/richard-costa.github.io/commit/6f580262b103b1c91896a8fdc52a5355e0eac6de"
-  },
-  {
-    "date": "2026-10-16",
-    "subject": "Remove robots.txt",
-    "sha": "95bc5110723fddaaa768067411eb844f6992bef9",
-    "short_sha": "95bc511",
-    "url": "https://github.com/richard-costa/richard-costa.github.io/commit/95bc5110723fddaaa768067411eb844f6992bef9"
   }
 ]
