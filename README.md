@@ -2,14 +2,6 @@
 
 [Site](https://richard-costa.github.io/) built with [Quarto](https://quarto.org/).
 
-## Local workflow
-
-```bash
-quarto preview
-quarto publish gh-pages  # after testing the current branch
-```
-
-## Structure
 
 - `index.qmd`, `writing.qmd`: homepage and aggregate writing listing.
 - `notes/`, `posts/`: reference notes and chronological posts.
