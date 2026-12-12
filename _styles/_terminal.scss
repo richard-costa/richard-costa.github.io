@@ -40,7 +40,7 @@
   box-shadow: 0 14px 38px rgba(0, 0, 0, 0.35);
   color: $text;
   font-family: $mono;
-  font-size: 0.78rem;
+  font-size: $font-size-meta;
 }
 
 .site-terminal-bar {
@@ -194,7 +194,7 @@
   background: rgba($bg, 0.75);
   color: $muted;
   font-family: $mono;
-  font-size: 0.68rem;
+  font-size: $font-size-meta;
 }
 
 .cmatrix-close {
@@ -206,7 +206,7 @@
   background: transparent;
   color: $muted;
   font-family: $mono;
-  font-size: 1rem;
+  font-size: $font-size-base;
   cursor: pointer;
 }
 

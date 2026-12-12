@@ -16,6 +16,7 @@
 body {
   background: $bg;
   color: $text;
+  font-size: $font-size-base;
   line-height: 1.72;
   text-rendering: optimizeLegibility;
 }
@@ -79,6 +80,8 @@ h1,
 h2,
 h3,
 h4,
+h5,
+h6,
 .quarto-title .title {
   color: $text-strong;
   font-family: $mono;
@@ -86,23 +89,35 @@ h4,
   letter-spacing: -0.035em;
 }
 
-h1 {
-  font-size: clamp(2rem, 5vw, 3.25rem);
+h1,
+.quarto-title h1.title {
+  font-size: $font-size-page;
 }
 
 h2 {
   margin-top: 2.8rem;
-  font-size: 1.45rem;
+  font-size: $font-size-section;
 }
 
 h3 {
-  font-size: 1.15rem;
+  font-size: $font-size-subheading;
+}
+
+h4,
+h5,
+h6 {
+  font-size: $font-size-base;
 }
 
 .quarto-title-meta,
 .description,
 .subtitle {
   color: $muted;
+}
+
+.quarto-title-meta-heading,
+.quarto-title-meta-contents {
+  font-size: $font-size-meta;
 }
 
 .quarto-title h1.title::before {

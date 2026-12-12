@@ -10,7 +10,7 @@
 
 .dropdown-item {
   color: $muted;
-  font-size: 0.8rem;
+  font-size: $font-size-control;
 }
 
 .dropdown-item:hover,
@@ -22,7 +22,7 @@
 // Feed links receive decorative brackets through pseudo-elements.
 .feed-link {
   font-family: $mono;
-  font-size: 0.76rem;
+  font-size: $font-size-control;
   text-decoration: none;
 }
 

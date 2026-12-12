@@ -15,14 +15,14 @@
 
 .navbar-brand {
   color: $text-strong !important;
-  font-size: 0.98rem;
+  font-size: $font-size-base;
   font-weight: 600;
   letter-spacing: -0.03em;
 }
 
 .navbar-nav .nav-link {
   color: $muted !important;
-  font-size: 0.92rem;
+  font-size: $font-size-control;
   text-transform: lowercase;
 }
 

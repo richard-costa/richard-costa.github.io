@@ -56,11 +56,6 @@
 
 .home-page-title {
   margin: 0;
-  color: $text-strong;
-  font-family: $mono;
-  font-size: clamp(2rem, 4vw, 3.25rem);
-  font-weight: 500;
-  letter-spacing: -0.035em;
   line-height: 1.2;
 }
 
@@ -75,7 +70,7 @@
 
 .hero-copy {
   color: $text;
-  font-size: 1.02rem;
+  font-size: $font-size-base;
 }
 
 .hero-copy p:last-child {
@@ -91,7 +86,7 @@
   gap: 0.3rem;
   color: $text;
   font-family: $mono;
-  font-size: 0.88rem;
+  font-size: $font-size-control;
 }
 
 .hero-links a {
@@ -145,7 +140,7 @@
   padding: 0.75rem 1rem;
   border-bottom: 1px solid $border;
   color: $text-strong;
-  font-size: 1rem;
+  font-size: $font-size-base;
   font-weight: 500;
   letter-spacing: -0.02em;
   text-transform: lowercase;
@@ -177,7 +172,7 @@
 
 .home-panel-name {
   color: $text-strong;
-  font-size: 0.95rem;
+  font-size: $font-size-base;
   line-height: 1.35;
   overflow-wrap: anywhere;
 }
@@ -189,7 +184,7 @@
 
 .home-panel-meta {
   color: $muted;
-  font-size: 0.8rem;
+  font-size: $font-size-meta;
   line-height: 1.45;
   overflow-wrap: anywhere;
 }
@@ -199,7 +194,7 @@
   padding: 0.65rem 1rem;
   border-top: 1px solid $border;
   color: $accent;
-  font-size: 0.82rem;
+  font-size: $font-size-control;
   text-decoration: none;
 }
 
@@ -212,15 +207,14 @@
 // Rotating wallpaper area. site.js toggles is-visible only after an asset loads;
 // the fixed aspect ratio reserves space before that asynchronous work finishes.
 .home-media-section {
+  align-self: center;
   width: 100%;
   min-width: 0;
-  margin-top: 0;
 }
 
 .home-media-intro {
-  margin: 0 0 0.65rem;
+  margin: 0.65rem 0 0;
   color: $muted;
-  font-size: 0.88rem;
   overflow-wrap: anywhere;
   visibility: hidden;
 }
@@ -284,7 +278,7 @@
   background: rgba($surface, 0.6);
   color: $text;
   font-family: $mono;
-  font-size: 0.82rem;
+  font-size: $font-size-control;
   text-align: left;
   cursor: pointer;
 }
