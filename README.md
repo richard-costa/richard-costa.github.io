@@ -1,28 +1,12 @@
-# richard-costa.github.io
+# [richard-costa.github.io](https://richard-costa.github.io/)
 
-[Site](https://richard-costa.github.io/) built with [Quarto](https://quarto.org/).
+My personal site for writing, projects, and links. Built with [Quarto](https://quarto.org/) and hosted on GitHub Pages.
 
+The [writing page](writing.qmd) collects entries from [notes](notes/) and [posts](posts/). The [homepage](index.qmd) shows the three most recent entries.
 
-- `index.qmd`, `writing.qmd`: homepage and aggregate writing listing.
-- `notes/`, `posts/`: reference notes and chronological posts.
-- `projects.qmd`, `links.qmd`, `changelog.qmd`, `404.qmd`: supporting pages.
-- `files/`, `data/`: downloads and runtime data.
-- `_templates/`, `_includes/`, `_scripts/`: listings, HTML includes and generators.
-- `theme.scss`, `_styles/`, `site.js`, `_quarto.yml`: presentation and site configuration.
+## Local development
 
-Feeds: `/writing.xml`, `/posts/index.xml`, and the generated `/notes.xml`.
+With Quarto, Python 3, and Git installed, run these commands from the repository root.
 
-## Homepage media
-
-Originals live in the sibling `arch-setup` repository:
-
-```bash
-cd ../arch-setup
-./scripts/sync-media.sh
-cd ../richard-costa.github.io
-./_scripts/update_home_media.sh
-```
-
-Pass the `arch-setup` path or set `ARCH_SETUP_ROOT` if it is not nearby. The generator reads `wallpapers/`, `video-wallpapers/`, and `media-sources.toml`, then rebuilds `assets/home-media/` and `data/home-media.json`.
-
-Normal `quarto render` does not require the sibling checkout or media tools.
+- `quarto preview` starts a local server and reloads the site as you edit.
+- `quarto render` builds the site in `_site/`.
