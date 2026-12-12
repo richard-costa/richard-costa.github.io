@@ -1,24 +1,38 @@
 [
   {
-    "objectID": "writing.html",
-    "href": "writing.html",
-    "title": "writing",
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "projects",
     "section": "",
-    "text": "Essays, notes, and posts, shown together by recent activity.\n\nnotes · posts · rss\n\n\n\n\n\n  \n    \n      note\n      Sep 26, 2026\n    \n    Introduction to Logic\n  \n\n  \n    \n      note\n      Sep 26, 2026\n    \n    Dirac Notation and Riesz Theorem\n  \n\n  \n    \n      note\n      Sep 26, 2026\n    \n    Review of Quantum Mechanics\n  \n\n  \n    \n      note\n      Sep 26, 2026\n    \n    Installing and updating Quarto on Arch Linux\n  \n\n  \n    \n      note\n      Sep 26, 2026\n    \n    Using the SDDM Astronaut theme\n  \n\n  \n    \n      note\n      Sep 26, 2026\n    \n    YAD calendar popup for Waybar\n  \n\n  \n    \n      post\n      May 20, 2026\n    \n    Music for an Elderly Elephant\n  \n\n\nNo matching items"
+    "text": "My Arch Linux workstation setup: installation scripts, package lists, dotfiles and desktop configuration."
   },
   {
-    "objectID": "posts/index.html",
-    "href": "posts/index.html",
-    "title": "posts",
+    "objectID": "projects.html#arch-setup",
+    "href": "projects.html#arch-setup",
+    "title": "projects",
     "section": "",
-    "text": "Small things worth sharing without turning them into essays.\nrss\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMusic for an Elderly Elephant\n\n\n\nwholesome\n\n\n\n\n\n\n\n\n\nMay 20, 2026\n\n\n\n\n\nNo matching items"
+    "text": "My Arch Linux workstation setup: installation scripts, package lists, dotfiles and desktop configuration."
   },
   {
-    "objectID": "changelog.html",
-    "href": "changelog.html",
-    "title": "changelog",
+    "objectID": "projects.html#this-website",
+    "href": "projects.html#this-website",
+    "title": "projects",
+    "section": "this website",
+    "text": "this website\nA personal Quarto site with writing, a rotating wallpaper collection and a small interactive terminal."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "about",
     "section": "",
-    "text": "Small site edits, generated from recent Git history.\n\nLoading recent changes…"
+    "text": "&gt; launch terminal_\n\n\n\n  \n  about\n\n\n  github\n  ·\n  linkedin\n  ·\n  résumé: EN/PT\n  ·\n  email\n\n\nPhysics graduate turned into Data Scientist and Python Developer. I guess the current fancy term for what I do is “AI Engineering”, let’s see how long that lasts. Also, remember, all work and no play brings you a worse day. Take care and poke around!\n\n\n\n  \n  If you wait a bit, you can see the wallpapers changing ;)\n\n\n\n\n\n\n  recent writing\n  \n  \n    \n      Introduction to Logic\n      note · Sep 26, 2026\n    \n  \n    \n      Dirac Notation and Riesz Theorem\n      note · Sep 26, 2026\n    \n  \n    \n      Review of Quantum Mechanics\n      note · Sep 26, 2026\n    \n  \n  \n  all writing →\n\nNo matching items\n\n\n  projects\n  \n    \n      arch-setup\n      Arch Linux workstation setup and dotfiles\n    \n    \n      this website\n      Quarto, notes and terminal experiments\n    \n  \n  all projects →"
+  },
+  {
+    "objectID": "posts/20260520-elephant.html",
+    "href": "posts/20260520-elephant.html",
+    "title": "Music for an Elderly Elephant",
+    "section": "",
+    "text": "Somewhere someone played piano to an elderly elephant. That’s it. Also, they flap their ears to express some emotions."
   },
   {
     "objectID": "notes/index.html",
@@ -168,73 +182,52 @@
     "text": "optional Hyprland keybinding\nFor SUPER + C:\nbindd = SUPER, C, Calendar, exec, ~/.config/waybar/scripts/calendar.sh\nTo float and center the popup:\nwindowrulev2 = float, class:^(?i:yad)$, title:^(Calendar)$\nwindowrulev2 = center, class:^(?i:yad)$, title:^(Calendar)$"
   },
   {
-    "objectID": "bookmarks.html",
-    "href": "bookmarks.html",
-    "title": "bookmarks",
+    "objectID": "changelog.html",
+    "href": "changelog.html",
+    "title": "changelog",
+    "section": "",
+    "text": "Small site edits, generated from recent Git history.\n\nLoading recent changes…"
+  },
+  {
+    "objectID": "posts/index.html",
+    "href": "posts/index.html",
+    "title": "posts",
+    "section": "",
+    "text": "Small things worth sharing without turning them into essays.\nrss\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMusic for an Elderly Elephant\n\n\n\nwholesome\n\n\n\n\n\n\n\n\n\nMay 20, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "writing.html",
+    "href": "writing.html",
+    "title": "writing",
+    "section": "",
+    "text": "Essays, notes, and posts, shown together by recent activity.\n\nnotes · posts · rss\n\n\n\n\n\n  \n    \n      note\n      Sep 26, 2026\n    \n    Introduction to Logic\n  \n\n  \n    \n      note\n      Sep 26, 2026\n    \n    Dirac Notation and Riesz Theorem\n  \n\n  \n    \n      note\n      Sep 26, 2026\n    \n    Review of Quantum Mechanics\n  \n\n  \n    \n      note\n      Sep 26, 2026\n    \n    Installing and updating Quarto on Arch Linux\n  \n\n  \n    \n      note\n      Sep 26, 2026\n    \n    Using the SDDM Astronaut theme\n  \n\n  \n    \n      note\n      Sep 26, 2026\n    \n    YAD calendar popup for Waybar\n  \n\n  \n    \n      post\n      May 20, 2026\n    \n    Music for an Elderly Elephant\n  \n\n\nNo matching items"
+  },
+  {
+    "objectID": "links.html",
+    "href": "links.html",
+    "title": "links",
     "section": "",
     "text": "References and links I want to keep around. Unlike notes, these are mostly pointers rather than things I wrote."
   },
   {
-    "objectID": "bookmarks.html#data-science-ml",
-    "href": "bookmarks.html#data-science-ml",
-    "title": "bookmarks",
+    "objectID": "links.html#data-science-ml",
+    "href": "links.html#data-science-ml",
+    "title": "links",
     "section": "data science / ml",
     "text": "data science / ml\n\nThe word “tensor” in machine learning, math, and physics — a useful explanation of how the term shifts across fields."
   },
   {
-    "objectID": "bookmarks.html#mathematical-physics",
-    "href": "bookmarks.html#mathematical-physics",
-    "title": "bookmarks",
+    "objectID": "links.html#mathematical-physics",
+    "href": "links.html#mathematical-physics",
+    "title": "links",
     "section": "mathematical physics",
     "text": "mathematical physics\n\nnLab: mathematical physics — a dense reference map for mathematical physics topics."
   },
   {
-    "objectID": "bookmarks.html#quarto-web",
-    "href": "bookmarks.html#quarto-web",
-    "title": "bookmarks",
+    "objectID": "links.html#quarto-web",
+    "href": "links.html#quarto-web",
+    "title": "links",
     "section": "quarto / web",
     "text": "quarto / web\n\nCreating your personal website using Quarto — a practical Quarto website walkthrough.\nAdding a blog to your existing Quarto website — notes on adding blog-style publishing to Quarto."
-  },
-  {
-    "objectID": "posts/20260520-elephant.html",
-    "href": "posts/20260520-elephant.html",
-    "title": "Music for an Elderly Elephant",
-    "section": "",
-    "text": "Somewhere someone played piano to an elderly elephant. That’s it. Also, they flap their ears to express some emotions."
-  },
-  {
-    "objectID": "now.html",
-    "href": "now.html",
-    "title": "now",
-    "section": "",
-    "text": "A small snapshot of what has my attention right now. Updated manually, not meant to be exhaustive."
-  },
-  {
-    "objectID": "now.html#building",
-    "href": "now.html#building",
-    "title": "now",
-    "section": "building",
-    "text": "building\n\nThis site — RSS, bookmarks, a changelog, and small terminal-style details."
-  },
-  {
-    "objectID": "now.html#learning-revisiting",
-    "href": "now.html#learning-revisiting",
-    "title": "now",
-    "section": "learning / revisiting",
-    "text": "learning / revisiting\n\nQuantum mechanics and mathematical physics through the notes on this site.\nLinux tooling and small desktop workflows."
-  },
-  {
-    "objectID": "now.html#reading",
-    "href": "now.html#reading",
-    "title": "now",
-    "section": "reading",
-    "text": "reading\nThis section stays intentionally current. I’ll add books, papers, and essays here when they are actually in rotation."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Richard Costa",
-    "section": "",
-    "text": "&gt; launch terminal_\n\n\n\nabout\n\n\ngithub · linkedin · résumé: EN/PT · email\n\n\nPhysics graduate turned into Data Scientist and Python Developer. I guess the current fancy term for what I do is “AI Engineering”, let’s see how long that lasts. Also, remember, all work and no play brings you a worse day. Take care and poke around!\n\n\n\nIf you wait a bit, you can see the wallpapers changing ;)\n\n\n\n\n\n\n\n\n\n\n  recent\n  \n  \n    \n      note\n      Introduction to Logic\n    \n  \n    \n      note\n      Dirac Notation and Riesz Theorem\n    \n  \n    \n      note\n      Review of Quantum Mechanics\n    \n  \n  \n  all writing →\n\nNo matching items\n\n\n\nblogroll (placeholders)\n\n\nnLab ↗ Quarto ↗"
   }
 ]

@@ -528,9 +528,9 @@
             output.innerHTML = `
               <a href="/notes/">notes/</a>
               <a href="/posts/">posts/</a>
-              <a href="/now.html">now/</a>
-              <a href="/bookmarks.html">bookmarks/</a>
-              <a href="/#blogroll">blogroll/</a>
+              <a href="/writing.html">writing/</a>
+              <a href="/projects.html">projects/</a>
+              <a href="/links.html">links/</a>
               <a href="/changelog.html">changelog/</a>
             `;
           }
