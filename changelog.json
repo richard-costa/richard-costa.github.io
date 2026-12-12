@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-12",
+    "subject": "update readme",
+    "sha": "0fbec34fbc50eb19394b5d6c5afcda03b332574b",
+    "short_sha": "0fbec34",
+    "url": "https://github.com/richard-costa/richard-costa.github.io/commit/0fbec34fbc50eb19394b5d6c5afcda03b332574b"
+  },
+  {
+    "date": "2026-12-12",
     "subject": "Simplify site README and document local preview and build commands",
     "sha": "7fb37c1b6a481585e25d403655897b9c04e55b93",
     "short_sha": "7fb37c1",
@@ -75,12 +82,5 @@
     "sha": "229c3a1af871d3c93ae8829c91f3b4f1d733ffa8",
     "short_sha": "229c3a1",
     "url": "https://github.com/richard-costa/richard-costa.github.io/commit/229c3a1af871d3c93ae8829c91f3b4f1d733ffa8"
-  },
-  {
-    "date": "2026-10-18",
-    "subject": "Align homepage panels and contain wallpapers",
-    "sha": "c4df549a9726ce7086069c1d927e848766938386",
-    "short_sha": "c4df549",
-    "url": "https://github.com/richard-costa/richard-costa.github.io/commit/c4df549a9726ce7086069c1d927e848766938386"
   }
 ]
