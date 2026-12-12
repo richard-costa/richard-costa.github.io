@@ -19,13 +19,13 @@ listing:
 
 ::::: {.home-hero}
 
-:::: {.home-about}
-
 ```{=html}
 <div class="home-terminal">
   <button type="button" class="home-terminal-invite" data-open-terminal>&gt; launch terminal_</button>
 </div>
 ```
+
+:::: {.home-about}
 
 ```{=html}
 <div class="home-identity">
