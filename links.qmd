@@ -1,6 +1,8 @@
 ---
-title: "bookmarks"
+title: "links"
 toc: false
+aliases:
+  - bookmarks.html
 ---
 
 References and links I want to keep around. Unlike notes, these are mostly pointers rather than things I wrote.

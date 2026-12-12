@@ -11,6 +11,7 @@ project:
     - data/equations.json
     - data/home-media.json
     - assets/home-media/**
+    - assets/profile_image.jpeg
     - google049b26ac0bdc9be4.html
 
 website:
@@ -23,17 +24,14 @@ website:
     right:
       - href: writing.qmd
         text: writing
-      - href: now.qmd
-        text: now
-      - text: more
-        menu:
-          - href: bookmarks.qmd
-            text: bookmarks
-          - href: changelog.qmd
-            text: changelog
+      - href: projects.qmd
+        text: projects
+      - href: links.qmd
+        text: links
 
   page-footer:
     left: "Richard Costa"
+    center: "[changelog](/changelog.html) · [rss](/writing.xml)"
     right: "Built with Quarto"
 
 format:

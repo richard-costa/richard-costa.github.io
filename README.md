@@ -13,7 +13,7 @@ quarto publish gh-pages  # after testing the current branch
 
 - `index.qmd`, `writing.qmd`: homepage and aggregate writing listing.
 - `notes/`, `posts/`: reference notes and chronological posts.
-- `bookmarks.qmd`, `now.qmd`, `changelog.qmd`, `404.qmd`: supporting pages.
+- `projects.qmd`, `links.qmd`, `changelog.qmd`, `404.qmd`: supporting pages.
 - `files/`, `data/`: downloads and runtime data.
 - `_templates/`, `_includes/`, `_scripts/`: listings, HTML includes and generators.
 - `theme.scss`, `_styles/`, `site.js`, `_quarto.yml`: presentation and site configuration.

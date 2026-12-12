@@ -1,0 +1,12 @@
+---
+title: "projects"
+toc: false
+---
+
+## [arch-setup](https://github.com/richard-costa/arch-setup)
+
+My Arch Linux workstation setup: installation scripts, package lists, dotfiles and desktop configuration.
+
+## [this website](https://github.com/richard-costa/richard-costa.github.io)
+
+A personal Quarto site with writing, a rotating wallpaper collection and a small interactive terminal.

@@ -15,16 +15,26 @@ listing:
   template: _templates/home-recent.ejs.md
 ---
 
-::: {.home-shell}
+:::::: {.home-shell}
 
-::: {.home-hero}
+::::: {.home-hero}
 
-::: {.home-terminal}
-<button type="button" class="home-terminal-invite" data-open-terminal>&gt; launch terminal_</button>
-:::
+:::: {.home-about}
 
-<div class="home-page-title">about</div>
+```{=html}
+<div class="home-terminal">
+  <button type="button" class="home-terminal-invite" data-open-terminal>&gt; launch terminal_</button>
+</div>
+```
 
+```{=html}
+<div class="home-identity">
+  <img class="home-avatar" src="assets/profile_image.jpeg" alt="Portrait of Richard Costa" width="64" height="64">
+  <h1 class="home-page-title">about</h1>
+</div>
+```
+
+```{=html}
 <nav class="hero-links" aria-label="Elsewhere">
   <a href="https://github.com/richard-costa">github</a>
   <span class="hero-link-separator" aria-hidden="true">·</span>
@@ -34,6 +44,7 @@ listing:
   <span class="hero-link-separator" aria-hidden="true">·</span>
   <a href="mailto:scosta.richard@gmail.com">email</a>
 </nav>
+```
 
 
 ::: {.hero-copy}
@@ -41,26 +52,39 @@ Physics graduate turned into Data Scientist and Python Developer. I guess the cu
 Also, remember, all work and no play brings you a worse day. Take care and poke around!
 :::
 
+::::
+
+```{=html}
 <section class="home-media-section">
   <p class="hero-copy home-media-intro">If you wait a bit, you can see the wallpapers changing ;)</p>
   <div id="home-media" class="home-media"></div>
 </section>
+```
 
-:::
+:::::
 
-::: {.home-panels}
+::::: {.home-panels}
 
 ::: {#home-recent}
 :::
 
-::: {#blogroll .home-blogroll}
-<div class="blogroll-title">blogroll (placeholders)</div>
-<nav class="blogroll-links" aria-label="Blogroll">
-  <a href="https://ncatlab.org/">nLab <span>↗</span></a>
-  <a href="https://quarto.org/">Quarto <span>↗</span></a>
-</nav>
-:::
+```{=html}
+<section class="home-panel home-projects" aria-labelledby="home-projects-title">
+  <h2 class="home-panel-title" id="home-projects-title">projects</h2>
+  <div class="home-panel-links">
+    <a class="home-panel-item" href="https://github.com/richard-costa/arch-setup">
+      <span class="home-panel-name">arch-setup</span>
+      <span class="home-panel-meta">Arch Linux workstation setup and dotfiles</span>
+    </a>
+    <a class="home-panel-item" href="https://github.com/richard-costa/richard-costa.github.io">
+      <span class="home-panel-name">this website</span>
+      <span class="home-panel-meta">Quarto, notes and terminal experiments</span>
+    </a>
+  </div>
+  <a class="home-panel-all" href="/projects.html">all projects →</a>
+</section>
+```
 
-:::
+:::::
 
-:::
+::::::

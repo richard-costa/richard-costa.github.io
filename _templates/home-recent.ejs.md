@@ -1,15 +1,15 @@
 ````{=html}
 <!-- Homepage listing: Quarto passes the newest cross-section items here. -->
-<div class="home-recent">
-  <div class="home-recent-title">recent</div>
-  <div class="home-recent-links">
+<section class="home-panel home-recent" aria-labelledby="home-recent-title">
+  <h2 class="home-panel-title" id="home-recent-title">recent writing</h2>
+  <div class="home-panel-links">
   <% for (const item of items) { %>
-    <a class="home-recent-item" href="<%- item.path %>">
-      <span class="home-recent-type"><%- item["writing-type"] || "writing" %></span>
-      <span class="home-recent-name"><%- item.title %></span>
+    <a class="home-panel-item" href="<%- item.path %>">
+      <span class="home-panel-name"><%- item.title %></span>
+      <span class="home-panel-meta home-recent-meta"><%- item["writing-type"] || "writing" %> · <%- item.date %></span>
     </a>
   <% } %>
   </div>
-  <a class="home-recent-all" href="/writing.html">all writing →</a>
-</div>
+  <a class="home-panel-all" href="/writing.html">all writing →</a>
+</section>
 ````
